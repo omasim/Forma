@@ -34,8 +34,8 @@ export default [
     description: 'Key–value pairs: inline, divided, or as a metadata grid.',
     classes: { base: 'dl', modifiers: ['dl-divided', 'dl-grid'] },
     examples: [{ title: 'Key–value', html: `<div class="grid-2">
-  <dl class="dl dl-divided"><dt>Base model</dt><dd>Qwen3-14B</dd><dt>Licence</dt><dd>Apache 2.0</dd><dt>Stages</dt><dd>SFT → DPO</dd></dl>
-  <dl class="dl dl-grid"><div><dt>engine</dt><dd>Unsloth + TRL</dd></div><div><dt>data</dt><dd>100K conv.</dd></div><div><dt>teacher</dt><dd>Qwen3-235B</dd></div><div><dt>context</dt><dd>128K</dd></div></dl>
+  <dl class="dl dl-divided"><dt>Base model</dt><dd>Basalt-14B</dd><dt>Licence</dt><dd>Apache 2.0</dd><dt>Stages</dt><dd>SFT → DPO</dd></dl>
+  <dl class="dl dl-grid"><div><dt>engine</dt><dd>Unsloth + TRL</dd></div><div><dt>data</dt><dd>100K conv.</dd></div><div><dt>teacher</dt><dd>Basalt-235B</dd></div><div><dt>context</dt><dd>128K</dd></div></dl>
 </div>` }],
     v5: { 'specimen-grid / model-meta': 'dl / dl dl-grid' },
   },

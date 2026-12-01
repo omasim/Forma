@@ -208,7 +208,7 @@ Tags are toggleable filters; chips are removable values.
     <button class="tag" aria-pressed="false">Digital</button>
   </div>
   <div class="cluster">
-    <span class="chip">Qwen3-14B <button class="chip-remove" aria-label="Remove Qwen3-14B">×</button></span>
+    <span class="chip">Basalt-14B <button class="chip-remove" aria-label="Remove Basalt-14B">×</button></span>
     <span class="chip">SFT <button class="chip-remove" aria-label="Remove SFT">×</button></span>
   </div>
 </div>
@@ -417,7 +417,7 @@ Code blocks with a copy action, inline code, and terminal/log output.
     <pre class="code-block" id="code-ex"><code><span class="tok-c">&lt;!-- one stylesheet --&gt;</span>
 &lt;link rel=<span class="tok-s">"stylesheet"</span> href=<span class="tok-s">"forma.min.css"</span>&gt;</code></pre>
   </div>
-  <pre class="log"><span class="log-line"><span class="log-time">09:14:02</span><span class="log-info">INFO</span> Training started — Qwen3-14B</span>
+  <pre class="log"><span class="log-line"><span class="log-time">09:14:02</span><span class="log-info">INFO</span> Training started — Basalt-14B</span>
 <span class="log-line"><span class="log-time">09:22:41</span><span class="log-ok">OK  </span> Checkpoint saved</span>
 <span class="log-line"><span class="log-time">09:23:12</span><span class="log-warn">WARN</span> VRAM 74.8 / 80 GB</span>
 <span class="log-line"><span class="log-time">09:41:03</span><span class="log-error">ERR </span> Disk full — retrying</span></pre>
@@ -640,9 +640,9 @@ Searchable single or multi select (WAI-ARIA combobox + listbox). Replaces v5 .cs
   <div class="combobox" data-forma="combobox" data-multiple>
     <div class="combobox-control"><input class="combobox-input" id="cb1" placeholder="Search models…"></div>
     <div class="listbox" role="listbox" aria-labelledby="cb1-l" hidden>
-      <div class="listbox-group">Qwen</div>
-      <div class="option" role="option" data-value="qwen3-14b" aria-selected="true">Qwen3-14B <span class="option-desc">14B</span></div>
-      <div class="option" role="option" data-value="qwen3-8b">Qwen3-8B <span class="option-desc">8B</span></div>
+      <div class="listbox-group">Basalt</div>
+      <div class="option" role="option" data-value="basalt-14b" aria-selected="true">Basalt-14B <span class="option-desc">14B</span></div>
+      <div class="option" role="option" data-value="basalt-8b">Basalt-8B <span class="option-desc">8B</span></div>
       <div class="listbox-group">Meta</div>
       <div class="option" role="option" data-value="llama-70b">Llama-3.3-70B <span class="option-desc">70B</span></div>
       <div class="option" role="option" data-value="llama-8b" aria-disabled="true">Llama-3.1-8B <span class="option-desc">deprecated</span></div>
@@ -911,7 +911,7 @@ Modal dialogs on native <dialog>: real focus trap, inert page, Escape, top layer
   <header class="dialog-header"><div><h2 class="dialog-title" id="dlg-train-t">Start training</h2><p class="dialog-desc" id="dlg-train-d">Estimated ≈ 5 hours · ≈ $45</p></div><button class="dialog-close" data-forma-close aria-label="Close"><svg class="fi" aria-hidden="true"><use href="forma-icons.svg#fi-x"/></svg></button></header>
   <div class="dialog-body">
     <div class="field"><label class="field-label" for="dlg-name">Run name</label><input class="input" id="dlg-name" value="forge-14b-dpo" autofocus></div>
-    <div class="field"><label class="field-label" for="dlg-base">Base model</label><select class="select" id="dlg-base"><option>Qwen3-14B</option><option>Qwen3-8B</option></select></div>
+    <div class="field"><label class="field-label" for="dlg-base">Base model</label><select class="select" id="dlg-base"><option>Basalt-14B</option><option>Basalt-8B</option></select></div>
   </div>
   <footer class="dialog-footer"><button class="btn btn-ghost" data-forma-close>Cancel</button><button class="btn btn-accent" data-forma-close="launch">Launch</button></footer>
 </dialog>
@@ -974,7 +974,7 @@ Non-modal floating panels on the native Popover API — light-dismiss and Escape
 <button class="btn" popovertarget="pop-about">About Forge-14B</button>
 <div class="popover" id="pop-about" popover>
   <p class="popover-title">Forge-14B</p>
-  <p>AI engineering assistant on Qwen3-14B. Trained with SFT + DPO across five domains.</p>
+  <p>AI engineering assistant on Basalt-14B. Trained with SFT + DPO across five domains.</p>
 </div>
 ```
 
@@ -1382,8 +1382,8 @@ Key–value pairs: inline, divided, or as a metadata grid.
 
 ```html
 <div class="grid-2">
-  <dl class="dl dl-divided"><dt>Base model</dt><dd>Qwen3-14B</dd><dt>Licence</dt><dd>Apache 2.0</dd><dt>Stages</dt><dd>SFT → DPO</dd></dl>
-  <dl class="dl dl-grid"><div><dt>engine</dt><dd>Unsloth + TRL</dd></div><div><dt>data</dt><dd>100K conv.</dd></div><div><dt>teacher</dt><dd>Qwen3-235B</dd></div><div><dt>context</dt><dd>128K</dd></div></dl>
+  <dl class="dl dl-divided"><dt>Base model</dt><dd>Basalt-14B</dd><dt>Licence</dt><dd>Apache 2.0</dd><dt>Stages</dt><dd>SFT → DPO</dd></dl>
+  <dl class="dl dl-grid"><div><dt>engine</dt><dd>Unsloth + TRL</dd></div><div><dt>data</dt><dd>100K conv.</dd></div><div><dt>teacher</dt><dd>Basalt-235B</dd></div><div><dt>context</dt><dd>128K</dd></div></dl>
 </div>
 ```
 
@@ -2301,10 +2301,10 @@ A model, tool or system at a glance: name, id, status, description, metadata gri
 
 ```html
 <div class="grid" style="--min:260px">
-  <article class="card model-card"><header class="model-card-head"><div><h3 class="model-card-name">Forge</h3><p class="model-card-id">14B · QWEN3-14B · APACHE 2.0</p></div><span class="badge badge-warning badge-dot">Training</span></header>
+  <article class="card model-card"><header class="model-card-head"><div><h3 class="model-card-name">Forge</h3><p class="model-card-id">14B · BASALT-14B · APACHE 2.0</p></div><span class="badge badge-warning badge-dot">Training</span></header>
     <p class="t-body-sm t-secondary">AI engineering assistant: data generation, dataset analysis, fine-tune configuration.</p>
     <dl class="dl dl-grid"><div><dt>engine</dt><dd>Unsloth + TRL</dd></div><div><dt>stages</dt><dd>SFT → DPO</dd></div><div><dt>data</dt><dd>100K conv.</dd></div></dl></article>
-  <article class="card model-card"><header class="model-card-head"><div><h3 class="model-card-name">Fehm</h3><p class="model-card-id">8B · QWEN3-8B · APACHE 2.0</p></div><span class="badge badge-success badge-dot">Active</span></header>
+  <article class="card model-card"><header class="model-card-head"><div><h3 class="model-card-name">Fehm</h3><p class="model-card-id">8B · BASALT-8B · APACHE 2.0</p></div><span class="badge badge-success badge-dot">Active</span></header>
     <p class="t-body-sm t-secondary">Chat assistant and generative UI layer. Multilingual.</p>
     <dl class="dl dl-grid"><div><dt>engine</dt><dd>Unsloth + TRL</dd></div><div><dt>stages</dt><dd>SFT → DPO</dd></div><div><dt>data</dt><dd>200K conv.</dd></div></dl></article>
 </div>

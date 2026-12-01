@@ -65,7 +65,7 @@ export default [
     <button class="tag" aria-pressed="false">Digital</button>
   </div>
   <div class="cluster">
-    <span class="chip">Qwen3-14B <button class="chip-remove" aria-label="Remove Qwen3-14B">×</button></span>
+    <span class="chip">Basalt-14B <button class="chip-remove" aria-label="Remove Basalt-14B">×</button></span>
     <span class="chip">SFT <button class="chip-remove" aria-label="Remove SFT">×</button></span>
   </div>
 </div>` }],
@@ -187,7 +187,7 @@ export default [
     <pre class="code-block" id="code-ex"><code><span class="tok-c">&lt;!-- one stylesheet --&gt;</span>
 &lt;link rel=<span class="tok-s">"stylesheet"</span> href=<span class="tok-s">"forma.min.css"</span>&gt;</code></pre>
   </div>
-  <pre class="log"><span class="log-line"><span class="log-time">09:14:02</span><span class="log-info">INFO</span> Training started — Qwen3-14B</span>
+  <pre class="log"><span class="log-line"><span class="log-time">09:14:02</span><span class="log-info">INFO</span> Training started — Basalt-14B</span>
 <span class="log-line"><span class="log-time">09:22:41</span><span class="log-ok">OK  </span> Checkpoint saved</span>
 <span class="log-line"><span class="log-time">09:23:12</span><span class="log-warn">WARN</span> VRAM 74.8 / 80 GB</span>
 <span class="log-line"><span class="log-time">09:41:03</span><span class="log-error">ERR </span> Disk full — retrying</span></pre>
