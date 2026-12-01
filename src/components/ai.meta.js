@@ -69,10 +69,10 @@ export default [
     description: 'A model, tool or system at a glance: name, id, status, description, metadata grid.',
     classes: { base: 'model-card', parts: ['model-card-head', 'model-card-name', 'model-card-id'] },
     examples: [{ title: 'Model cards', html: `<div class="grid" style="--min:260px">
-  <article class="card model-card"><header class="model-card-head"><div><h3 class="model-card-name">Forge</h3><p class="model-card-id">14B · QWEN3-14B · APACHE 2.0</p></div><span class="badge badge-warning badge-dot">Training</span></header>
+  <article class="card model-card"><header class="model-card-head"><div><h3 class="model-card-name">Forge</h3><p class="model-card-id">14B · BASALT-14B · APACHE 2.0</p></div><span class="badge badge-warning badge-dot">Training</span></header>
     <p class="t-body-sm t-secondary">AI engineering assistant: data generation, dataset analysis, fine-tune configuration.</p>
     <dl class="dl dl-grid"><div><dt>engine</dt><dd>Unsloth + TRL</dd></div><div><dt>stages</dt><dd>SFT → DPO</dd></div><div><dt>data</dt><dd>100K conv.</dd></div></dl></article>
-  <article class="card model-card"><header class="model-card-head"><div><h3 class="model-card-name">Fehm</h3><p class="model-card-id">8B · QWEN3-8B · APACHE 2.0</p></div><span class="badge badge-success badge-dot">Active</span></header>
+  <article class="card model-card"><header class="model-card-head"><div><h3 class="model-card-name">Fehm</h3><p class="model-card-id">8B · BASALT-8B · APACHE 2.0</p></div><span class="badge badge-success badge-dot">Active</span></header>
     <p class="t-body-sm t-secondary">Chat assistant and generative UI layer. Multilingual.</p>
     <dl class="dl dl-grid"><div><dt>engine</dt><dd>Unsloth + TRL</dd></div><div><dt>stages</dt><dd>SFT → DPO</dd></div><div><dt>data</dt><dd>200K conv.</dd></div></dl></article>
 </div>` }],

@@ -14,7 +14,7 @@ export default [
   <header class="dialog-header"><div><h2 class="dialog-title" id="dlg-train-t">Start training</h2><p class="dialog-desc" id="dlg-train-d">Estimated ≈ 5 hours · ≈ $45</p></div><button class="dialog-close" data-forma-close aria-label="Close">${ic('x')}</button></header>
   <div class="dialog-body">
     <div class="field"><label class="field-label" for="dlg-name">Run name</label><input class="input" id="dlg-name" value="forge-14b-dpo" autofocus></div>
-    <div class="field"><label class="field-label" for="dlg-base">Base model</label><select class="select" id="dlg-base"><option>Qwen3-14B</option><option>Qwen3-8B</option></select></div>
+    <div class="field"><label class="field-label" for="dlg-base">Base model</label><select class="select" id="dlg-base"><option>Basalt-14B</option><option>Basalt-8B</option></select></div>
   </div>
   <footer class="dialog-footer"><button class="btn btn-ghost" data-forma-close>Cancel</button><button class="btn btn-accent" data-forma-close="launch">Launch</button></footer>
 </dialog>
@@ -55,7 +55,7 @@ export default [
     examples: [{ title: 'Popover', html: `<button class="btn" popovertarget="pop-about">About Forge-14B</button>
 <div class="popover" id="pop-about" popover>
   <p class="popover-title">Forge-14B</p>
-  <p>AI engineering assistant on Qwen3-14B. Trained with SFT + DPO across five domains.</p>
+  <p>AI engineering assistant on Basalt-14B. Trained with SFT + DPO across five domains.</p>
 </div>` }],
     a11y: ['popovertarget wires aria-expanded on the trigger automatically.', 'Forma.js flips the panel when it would overflow the viewport.'],
     js: { auto: '[popover]', api: 'Forma.position(panel, trigger, { placement })' },

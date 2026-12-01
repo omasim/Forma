@@ -138,9 +138,9 @@ export default [
   <div class="combobox" data-forma="combobox" data-multiple>
     <div class="combobox-control"><input class="combobox-input" id="cb1" placeholder="Search models…"></div>
     <div class="listbox" role="listbox" aria-labelledby="cb1-l" hidden>
-      <div class="listbox-group">Qwen</div>
-      <div class="option" role="option" data-value="qwen3-14b" aria-selected="true">Qwen3-14B <span class="option-desc">14B</span></div>
-      <div class="option" role="option" data-value="qwen3-8b">Qwen3-8B <span class="option-desc">8B</span></div>
+      <div class="listbox-group">Basalt</div>
+      <div class="option" role="option" data-value="basalt-14b" aria-selected="true">Basalt-14B <span class="option-desc">14B</span></div>
+      <div class="option" role="option" data-value="basalt-8b">Basalt-8B <span class="option-desc">8B</span></div>
       <div class="listbox-group">Meta</div>
       <div class="option" role="option" data-value="llama-70b">Llama-3.3-70B <span class="option-desc">70B</span></div>
       <div class="option" role="option" data-value="llama-8b" aria-disabled="true">Llama-3.1-8B <span class="option-desc">deprecated</span></div>
